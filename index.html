@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="T AND J GRANITE AND MARBLE (Reg: 2024/281577/07) — Logistics, Freight, Distribution and General Supply Hub based in Fourways, Johannesburg, Gauteng, South Africa.">
+    <title>T AND J GRANITE AND MARBLE | Logistics, Freight & Supply Hub</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#040B1A',
+                            900: '#08142E',
+                            800: '#0E2047',
+                            700: '#162F66',
+                        },
+                        royal: {
+                            500: '#2563EB',
+                            600: '#1D4ED8',
+                            700: '#1E40AF',
+                        },
+                        silver: {
+                            100: '#F1F5F9',
+                            200: '#E2E8F0',
+                            300: '#CBD5E1',
+                            400: '#94A3B8',
+                            500: '#64748B',
+                        },
+                        accent: {
+                            orange: '#F97316',
+                            orangeHover: '#EA580C',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 3s infinite',
+                        'dash-flow': 'dashFlow 24s linear infinite',
+                        'whatsapp-ring': 'whatsappRing 2.2s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        dashFlow: {
+                            '0%': { strokeDashoffset: '1000' },
+                            '100%': { strokeDashoffset: '0' },
+                        },
+                        whatsappRing: {
+                            '0%': { transform: 'scale(1)', opacity: '0.65' },
+                            '70%': { transform: 'scale(1.38)', opacity: '0' },
+                            '100%': { transform: 'scale(1.38)', opacity: '0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom corporate styling & animations */
+        body {
+            overflow-x: hidden;
+        }
+
+        /* Full-Website Video-Like Cinematic Sliding Background */
+        @keyframes videoPanZoom1 {
+            0% { transform: scale(1.02) translate3d(0%, 0%, 0); }
+            50% { transform: scale(1.13) translate3d(-2%, -1.5%, 0); }
+            100% { transform: scale(1.06) translate3d(1.5%, 1%, 0); }
+        }
+        @keyframes videoPanZoom2 {
+            0% { transform: scale(1.12) translate3d(1.5%, -1%, 0); }
+            50% { transform: scale(1.03) translate3d(-1.5%, 1.5%, 0); }
+            100% { transform: scale(1.1) translate3d(0%, 0%, 0); }
+        }
+        .global-bg-slide {
+            position: absolute;
+            inset: -4%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 2.2s cubic-bezier(0.4, 0, 0.2, 1);
+            will-change: transform, opacity;
+            z-index: 0;
+        }
+        .global-bg-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+        .global-bg-slide.active.motion-a {
+            animation: videoPanZoom1 14s ease-in-out infinite alternate;
+        }
+        .global-bg-slide.active.motion-b {
+            animation: videoPanZoom2 14s ease-in-out infinite alternate;
+        }
+
+        /* Floating & Moving Logistics Animations */
+        @keyframes convoyMove {
+            0% { transform: translateX(-120px); opacity: 0; }
+            15% { opacity: 0.9; }
+            85% { opacity: 0.9; }
+            100% { transform: translateX(calc(100vw + 120px)); opacity: 0; }
+        }
+        .animate-convoy {
+            animation: convoyMove 22s linear infinite;
+        }
+        .animate-convoy-slow {
+            animation: convoyMove 32s linear 8s infinite;
+        }
+
+        @keyframes orbDrift {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(35px, -25px) scale(1.08); }
+            66% { transform: translate(-25px, 20px) scale(0.95); }
+        }
+        .animate-orb {
+            animation: orbDrift 16s ease-in-out infinite;
+        }
+
+        @keyframes borderShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-gradient-border {
+            background-size: 200% 200%;
+            animation: borderShimmer 5s ease infinite;
+        }
+
+        /* Reveal on scroll utility */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Refined Glassmorphism & Elevated Cards */
+        .glass-nav {
+            backdrop-filter: blur(18px) saturate(180%);
+            -webkit-backdrop-filter: blur(18px) saturate(180%);
+        }
+
+        .nav-link-fancy {
+            position: relative;
+        }
+        .nav-link-fancy::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 2px;
+            background: linear-gradient(90deg, #2563EB, #F97316);
+            border-radius: 9999px;
+            transition: width 0.3s ease;
+        }
+        .nav-link-fancy:hover::after {
+            width: 100%;
+        }
+
+        .service-card-premium {
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #1D4ED8, #3B82F6, #F97316);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .service-card-premium:hover::before {
+            opacity: 1;
+        }
+
+        /* Subtle grid pattern overlay */
+        .bg-corporate-grid {
+            background-image: radial-gradient(rgba(37, 99, 235, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .dark .bg-corporate-grid {
+            background-image: radial-gradient(rgba(59, 130, 246, 0.18) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* FAQ Accordion smooth height */
+        .faq-answer {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .faq-item.open .faq-answer {
+            grid-template-rows: 1fr;
+        }
+        .faq-inner {
+            overflow: hidden;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        /* Loader curtain */
+        #page-loader {
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+        }
+    </style>
+</head>
+<body class="bg-transparent text-navy-900 dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-royal-600 selection:text-white relative">
+
+    <!-- ===================================================================== -->
+    <!-- FULL-WEBSITE CINEMATIC VIDEO-LIKE SLIDING BACKGROUND (ONLY YOUR PEXELS PHOTOS) -->
+    <!-- ===================================================================== -->
+    <div id="global-video-background" class="fixed inset-0 -z-10 overflow-hidden pointer-events-none bg-navy-950">
+        <!-- Photo 1: Scania Truck on Highway (Pexels 38559056) -->
+        <div class="global-bg-slide active motion-a" style="background-image: url('https://images.pexels.com/photos/38559056/pexels-photo-38559056.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <!-- Photo 2: Stacked Shipping Containers in Port (Pexels 33675681) -->
+        <div class="global-bg-slide motion-b" style="background-image: url('https://images.pexels.com/photos/33675681/pexels-photo-33675681.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <!-- Photo 3: Cargo Truck on Highway (Pexels 34365732) -->
+        <div class="global-bg-slide motion-a" style="background-image: url('https://images.pexels.com/photos/34365732/pexels-photo-34365732.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <!-- Photo 4: Organized Equipment & Supply Storage (Pexels 32437425) -->
+        <div class="global-bg-slide motion-b" style="background-image: url('https://images.pexels.com/photos/32437425/pexels-photo-32437425.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <!-- Photo 5: Logistics Distribution Warehouse (Pexels 4277794) -->
+        <div class="global-bg-slide motion-a" style="background-image: url('https://images.pexels.com/photos/4277794/pexels-photo-4277794.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+        <!-- Photo 6: Previously Uploaded Gauteng Skyline (Pexels 33622130) -->
+        <div class="global-bg-slide motion-b" style="background-image: url('https://images.pexels.com/photos/33622130/pexels-photo-33622130.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+
+        <!-- Adaptive Day/Night Atmospheric Overlay so the sliding photos remain visible across the entire site -->
+        <div class="absolute inset-0 z-[2] bg-white/55 dark:bg-navy-950/60 transition-colors duration-500"></div>
+        <div class="absolute inset-0 z-[2] bg-gradient-to-b from-navy-950/30 via-transparent to-navy-950/45 dark:from-navy-950/60 dark:via-navy-950/25 dark:to-navy-950/70"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CORPORATE LOADING SCREEN                                              -->
+    <!-- ===================================================================== -->
+    <div id="page-loader" class="fixed inset-0 z-[100] bg-navy-950 flex flex-col items-center justify-center">
+        <div class="relative flex items-center justify-center w-20 h-20 mb-5">
+            <div class="absolute inset-0 rounded-2xl border-2 border-royal-500/30 animate-ping"></div>
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-royal-600 to-navy-800 border border-silver-300/20 flex items-center justify-center shadow-2xl">
+                <svg class="w-9 h-9 text-white" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="24" cy="24" r="19" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3" class="text-royal-500"/>
+                    <path d="M10 26H32L38 20H16L10 26Z" fill="#2563EB"/>
+                    <path d="M14 31H36L31 35H9L14 31Z" fill="#F97316"/>
+                    <path d="M16 14H34V18H27V29H23V18H16V14Z" fill="white"/>
+                </svg>
+            </div>
+        </div>
+        <p class="font-display font-bold tracking-[0.22em] text-xs text-silver-300 uppercase">T AND J GRANITE AND MARBLE</p>
+        <p class="text-[11px] text-silver-400 mt-1 tracking-wider">LOGISTICS • FREIGHT • SUPPLY HUB</p>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- STICKY NAVIGATION BAR                                                 -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-50 glass-nav bg-white/85 dark:bg-navy-950/85 border-b border-silver-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-royal-600 via-royal-700 to-navy-900 border border-white/15 flex items-center justify-center shadow-lg shadow-royal-600/20 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-white" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 26H32L38 20H16L10 26Z" fill="#60A5FA"/>
+                            <path d="M14 31H36L31 35H9L14 31Z" fill="#F97316"/>
+                            <path d="M16 14H34V18H27V29H23V18H16V14Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-display font-extrabold text-sm sm:text-base tracking-tight text-navy-900 dark:text-white leading-none">
+                            T AND J GRANITE AND MARBLE
+                        </span>
+                        <span class="block text-[10px] font-semibold tracking-[0.18em] text-royal-600 dark:text-blue-400 uppercase mt-1">
+                            Logistics • Freight • Supply Hub
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#home" class="nav-link-fancy text-xs font-display font-bold uppercase tracking-wider text-navy-900 dark:text-silver-200 hover:text-royal-600 dark:hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="nav-link-fancy text-xs font-display font-bold uppercase tracking-wider text-navy-900 dark:text-silver-200 hover:text-royal-600 dark:hover:text-white transition-colors">About Us</a>
+                    <a href="#services" class="nav-link-fancy text-xs font-display font-bold uppercase tracking-wider text-navy-900 dark:text-silver-200 hover:text-royal-600 dark:hover:text-white transition-colors">Services</a>
+                    <a href="#hub" class="nav-link-fancy text-xs font-display font-bold uppercase tracking-wider text-navy-900 dark:text-silver-200 hover:text-royal-600 dark:hover:text-white transition-colors">Freight and Supply Hub</a>
+                    <a href="#contact" class="nav-link-fancy text-xs font-display font-bold uppercase tracking-wider text-navy-900 dark:text-silver-200 hover:text-royal-600 dark:hover:text-white transition-colors">Contacts</a>
+                </nav>
+
+                <!-- Right Controls: Theme Toggle, CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <!-- Day / Night Toggle -->
+                    <button id="theme-toggle" type="button" aria-label="Toggle Day and Night Mode" class="w-10 h-10 rounded-xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/15 text-navy-900 dark:text-silver-200 hover:border-royal-500 flex items-center justify-center transition-colors">
+                        <svg id="sun-icon" class="w-5 h-5 hidden text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                        </svg>
+                        <svg id="moon-icon" class="w-5 h-5 text-navy-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                        </svg>
+                    </button>
+
+                    <!-- Desktop Quote Button -->
+                    <a href="#quote" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-royal-600 to-royal-700 hover:from-royal-500 hover:to-royal-600 text-white font-display font-bold text-xs uppercase tracking-wider shadow-lg shadow-royal-600/25 transition-all">
+                        <span>Request a Quote</span>
+                    </a>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" class="lg:hidden w-10 h-10 rounded-xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/15 flex flex-col items-center justify-center gap-1.5">
+                        <span id="ham-1" class="w-5 h-0.5 bg-navy-900 dark:bg-white rounded-full transition-transform duration-300"></span>
+                        <span id="ham-2" class="w-5 h-0.5 bg-navy-900 dark:bg-white rounded-full transition-opacity duration-300"></span>
+                        <span id="ham-3" class="w-5 h-0.5 bg-navy-900 dark:bg-white rounded-full transition-transform duration-300"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white/95 dark:bg-navy-950/95 border-t border-silver-200 dark:border-white/10 px-4 pt-4 pb-6 space-y-2">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl font-display font-bold text-xs uppercase tracking-wider text-navy-900 dark:text-white hover:bg-silver-100 dark:hover:bg-navy-900">Home</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl font-display font-bold text-xs uppercase tracking-wider text-navy-900 dark:text-white hover:bg-silver-100 dark:hover:bg-navy-900">About Us</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl font-display font-bold text-xs uppercase tracking-wider text-navy-900 dark:text-white hover:bg-silver-100 dark:hover:bg-navy-900">Services</a>
+            <a href="#hub" class="mobile-link block px-4 py-3 rounded-xl font-display font-bold text-xs uppercase tracking-wider text-navy-900 dark:text-white hover:bg-silver-100 dark:hover:bg-navy-900">Freight and Supply Hub</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl font-display font-bold text-xs uppercase tracking-wider text-navy-900 dark:text-white hover:bg-silver-100 dark:hover:bg-navy-900">Contacts</a>
+            <div class="pt-2">
+                <a href="#quote" class="mobile-link block text-center px-4 py-3.5 rounded-xl bg-royal-600 text-white font-display font-bold text-xs uppercase tracking-wider shadow-lg">Request a Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 3. CINEMATIC HERO SECTION (SHOWCASING FULL-SCREEN SLIDING BACKGROUND) -->
+    <!-- ===================================================================== -->
+    <section id="home" class="relative min-h-[92vh] flex items-center overflow-hidden">
+        <!-- Rich Dark Cinematic Contrast Gradient for Hero Legibility -->
+        <div class="absolute inset-0 z-[1] bg-gradient-to-r from-navy-950/90 via-navy-950/75 to-navy-900/45"></div>
+        <div class="absolute inset-0 z-[1] bg-gradient-to-t from-navy-950/80 via-transparent to-navy-950/35"></div>
+
+        <!-- Animated Ambient Logistics Glow Orbs -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-royal-600/25 rounded-full blur-3xl z-[2] pointer-events-none animate-orb"></div>
+        <div class="absolute bottom-10 right-1/4 w-80 h-80 bg-accent-orange/15 rounded-full blur-3xl z-[2] pointer-events-none animate-float"></div>
+
+        <!-- Animated Moving Freight Light Streak along bottom of Hero -->
+        <div class="absolute bottom-0 inset-x-0 h-px bg-white/15 z-[3] overflow-hidden pointer-events-none">
+            <div class="w-32 h-full bg-gradient-to-r from-transparent via-accent-orange to-transparent animate-convoy"></div>
+        </div>
+
+        <!-- Hero Content Container -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Left Headline & Action Block -->
+                <div class="lg:col-span-8 space-y-6">
+                    <!-- Corporate Location Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-silver-200 tracking-wide animate-float">
+                        <span class="w-2 h-2 rounded-full bg-accent-orange animate-ping"></span>
+                        <span>FOURWAYS, JOHANNESBURG • SOUTH AFRICAN SUPPLY &amp; FREIGHT HUB</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white tracking-tight leading-[1.08]">
+                        CONNECTING BUSINESSES.
+                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-royal-500 via-blue-400 to-silver-200 mt-1">
+                            MOVING THE FUTURE.
+                        </span>
+                    </h1>
+
+                    <!-- Supporting Headline -->
+                    <p class="font-display font-semibold text-lg sm:text-xl md:text-2xl text-silver-100 max-w-2xl">
+                        Your Trusted Logistics, Freight &amp; Supply Partner in South Africa.
+                    </p>
+
+                    <!-- Supporting Description -->
+                    <p class="text-base sm:text-lg text-silver-300 max-w-2xl leading-relaxed">
+                        Delivering dependable logistics, freight coordination, distribution and general supply solutions designed to keep businesses moving.
+                    </p>
+
+                    <!-- Two Premium Animated Buttons -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-3">
+                        <a href="#services" class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-gradient-to-r from-royal-600 via-blue-600 to-royal-500 animate-gradient-border text-white font-display font-bold text-sm tracking-wider uppercase shadow-2xl shadow-royal-600/40 transition-all duration-300 transform hover:-translate-y-1">
+                            <span>EXPLORE OUR SERVICES</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+
+                        <a href="#quote" class="group inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 hover:border-accent-orange text-white font-display font-bold text-sm tracking-wider uppercase transition-all duration-300 transform hover:-translate-y-1">
+                            <span>REQUEST A QUOTE</span>
+                            <span class="w-2 h-2 rounded-full bg-accent-orange group-hover:scale-125 transition-transform"></span>
+                        </a>
+                    </div>
+
+                    <!-- Slide Indicator Controls for the 6 Uploaded Pexels Photos -->
+                    <div class="pt-6 flex flex-wrap items-center gap-4">
+                        <div class="flex items-center gap-2" id="hero-dots">
+                            <button type="button" data-slide="0" aria-label="Slide 1" class="hero-dot h-1.5 w-8 rounded-full bg-accent-orange transition-all duration-300"></button>
+                            <button type="button" data-slide="1" aria-label="Slide 2" class="hero-dot h-1.5 w-3 rounded-full bg-white/35 hover:bg-white/60 transition-all duration-300"></button>
+                            <button type="button" data-slide="2" aria-label="Slide 3" class="hero-dot h-1.5 w-3 rounded-full bg-white/35 hover:bg-white/60 transition-all duration-300"></button>
+                            <button type="button" data-slide="3" aria-label="Slide 4" class="hero-dot h-1.5 w-3 rounded-full bg-white/35 hover:bg-white/60 transition-all duration-300"></button>
+                            <button type="button" data-slide="4" aria-label="Slide 5" class="hero-dot h-1.5 w-3 rounded-full bg-white/35 hover:bg-white/60 transition-all duration-300"></button>
+                            <button type="button" data-slide="5" aria-label="Slide 6" class="hero-dot h-1.5 w-3 rounded-full bg-white/35 hover:bg-white/60 transition-all duration-300"></button>
+                        </div>
+                        <span id="hero-slide-caption" class="text-xs font-medium text-silver-300 tracking-wide">
+                            01 / 06 — Highway Freight Transit
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Animated Scroll Down Indicator -->
+        <a href="#about" aria-label="Scroll to About Us" class="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1.5 text-silver-300 hover:text-white transition-colors">
+            <span class="text-[10px] uppercase tracking-[0.25em] font-semibold">Scroll</span>
+            <div class="w-5 h-8 rounded-full border border-white/30 flex justify-center p-1">
+                <span class="w-1 h-2 rounded-full bg-accent-orange animate-bounce"></span>
+            </div>
+        </a>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. ABOUT THE COMPANY SECTION                                          -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-24 bg-white/60 dark:bg-navy-950/55 backdrop-blur-sm relative overflow-hidden border-t border-silver-200/70 dark:border-white/10">
+        <div class="absolute inset-0 bg-corporate-grid opacity-50 pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+                <!-- Left Visual Composition (Using Uploaded Pexels Warehouse & Gauteng Skyline Photos) -->
+                <div class="lg:col-span-6 reveal">
+                    <div class="relative">
+                        <!-- Main Image Card (Photo by imeenhae from Pexels: 4277794) -->
+                        <div class="rounded-3xl overflow-hidden shadow-2xl border border-silver-200 dark:border-white/10 aspect-[4/3]">
+                            <img src="https://images.pexels.com/photos/4277794/pexels-photo-4277794.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                                 alt="Logistics and Distribution Warehouse Operations"
+                        <!-- Submission Confirmation Message -->
+                        <div id="quote-summary-panel" class="hidden mt-6 p-6 rounded-2xl bg-navy-950 text-white border border-emerald-500/40 flex items-center justify-between gap-4">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-display font-bold text-base text-white">Quotation Submitted</h3>
+                                    <p class="text-xs text-silver-300 mt-0.5">Your quotation request has been submitted.</p>
+                                </div>
+                            </div>
+                            <button type="button" id="close-summary-btn" class="text-silver-400 hover:text-white text-xs uppercase font-bold shrink-0">Close</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Narrative -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider">
+                        <span class="w-1.5 h-1.5 rounded-full bg-royal-600 dark:bg-blue-400"></span>
+                        <span>About The Company</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 dark:text-white tracking-tight leading-tight">
+                        BUILT TO MOVE BUSINESS FORWARD.
+                    </h2>
+
+                    <p class="text-base sm:text-lg text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                        <strong class="text-navy-900 dark:text-white font-semibold">T AND J GRANITE AND MARBLE</strong> is a South African registered private company operating from Fourways, Johannesburg. The company is positioned to provide logistics, freight, distribution and general supply solutions to businesses, organisations and commercial clients.
+                    </p>
+
+                    <p class="text-base text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                        Our focus is to deliver dependable service, professional coordination and practical supply solutions that help businesses operate efficiently.
+                    </p>
+
+                    <!-- Verified Registry Metrics / Operational Pillars (Zero Fabricated Numbers) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+                        <div class="p-4 rounded-2xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/10">
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-royal-600 dark:text-blue-400 counter-year" data-target="2024">2024</p>
+                            <p class="text-xs font-semibold text-navy-800/70 dark:text-silver-400 mt-1">Year Registered</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/10">
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-navy-900 dark:text-white counter-pillars" data-target="6">6</p>
+                            <p class="text-xs font-semibold text-navy-800/70 dark:text-silver-400 mt-1">Core Service Areas</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/10">
+                            <p class="font-display font-extrabold text-lg sm:text-xl text-emerald-600 dark:text-emerald-400">ACTIVE</p>
+                            <p class="text-xs font-semibold text-navy-800/70 dark:text-silver-400 mt-1">CIPC In Business</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-silver-100 dark:bg-navy-900 border border-silver-200 dark:border-white/10">
+                            <p class="font-display font-extrabold text-lg sm:text-xl text-accent-orange">GP • ZA</p>
+                            <p class="text-xs font-semibold text-navy-800/70 dark:text-silver-400 mt-1">Fourways Base</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. OUR SERVICES SECTION (6 CORE SERVICES WITH REQUEST BUTTONS)        -->
+    <!-- ===================================================================== -->
+    <section id="services" class="py-24 bg-silver-100/55 dark:bg-navy-900/50 backdrop-blur-sm border-y border-silver-200/80 dark:border-white/10 relative overflow-hidden">
+        <!-- Animated Corridor Transit Line -->
+        <div class="absolute top-0 inset-x-0 h-0.5 bg-transparent overflow-hidden pointer-events-none">
+            <div class="w-40 h-full bg-gradient-to-r from-transparent via-royal-500 to-transparent animate-convoy-slow"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider">
+                    <span>Core Operational Capabilities</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 dark:text-white tracking-tight">
+                    OUR SERVICES
+                </h2>
+                <p class="text-base sm:text-lg text-navy-800/75 dark:text-silver-300">
+                    Structured logistics, freight coordination and supply solutions tailored to support commercial, institutional and business operations.
+                </p>
+            </div>
+
+            <!-- 6 Service Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Service 01 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">01</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            Freight Solutions
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Freight coordination and transportation solutions for commercial and business requirements.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Freight Solutions" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 02 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">02</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            Logistics Management
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Professional logistics coordination designed to support efficient movement of goods.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Logistics Management" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 03 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">03</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            General Supply
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Supply of general goods, materials and business-related products according to customer requirements.
+                        </p>
+                    </div>
+                    <button type="button" data-service="General Supply" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 04 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">04</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            Distribution Services
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Distribution coordination and delivery solutions for businesses and organisations.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Distribution Services" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 05 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">05</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            Commercial Supply
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Supply solutions for companies, contractors, institutions and commercial clients.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Commercial Supply" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 06 -->
+                <div class="reveal service-card-premium group rounded-3xl bg-white dark:bg-navy-950 border border-silver-200/90 dark:border-white/10 p-8 shadow-lg shadow-navy-900/5 hover:shadow-2xl hover:shadow-royal-600/15 hover:border-royal-500/60 transition-all duration-300 flex flex-col justify-between hover:-translate-y-2">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 flex items-center justify-center group-hover:bg-royal-600 group-hover:text-white transition-colors duration-300">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                                </svg>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-silver-300 dark:text-white/15 group-hover:text-royal-500/40 transition-colors">06</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900 dark:text-white mb-3">
+                            Procurement Support
+                        </h3>
+                        <p class="text-sm text-navy-800/75 dark:text-silver-300 leading-relaxed mb-6">
+                            Assistance with sourcing and coordinating products according to customer specifications.
+                        </p>
+                    </div>
+                    <button type="button" data-service="Procurement Support" class="request-service-btn w-full py-3 px-5 rounded-xl border border-royal-600/30 dark:border-blue-400/30 text-royal-600 dark:text-blue-400 group-hover:bg-royal-600 group-hover:text-white group-hover:border-royal-600 font-display font-bold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2">
+                        <span>Request Service</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. FREIGHT AND SUPPLY HUB (ANIMATED NETWORK ECOSYSTEM)                -->
+    <!-- ===================================================================== -->
+    <section id="hub" class="py-24 bg-navy-950/60 backdrop-blur-sm text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-950/55 via-navy-950/35 to-navy-950/65"></div>
+        <!-- Animated Transit Beam -->
+        <div class="absolute bottom-0 inset-x-0 h-px bg-white/10 overflow-hidden pointer-events-none">
+            <div class="w-48 h-full bg-gradient-to-r from-transparent via-blue-400 to-transparent animate-convoy"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Left Copy -->
+                <div class="lg:col-span-5 space-y-6 reveal">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-royal-500/20 border border-royal-400/30 text-blue-300 text-xs font-bold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse"></span>
+                        <span>Integrated Supply Ecosystem</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight">
+                        ONE HUB. MULTIPLE BUSINESS SOLUTIONS.
+                    </h2>
+
+                    <p class="text-base text-silver-300 leading-relaxed">
+                        From our operating base in Fourways, Johannesburg, <strong class="text-white">T AND J GRANITE AND MARBLE</strong> bridges the operational gap between product suppliers, freight transport corridors, distribution points and commercial end-clients.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-royal-600/30 border border-royal-400/40 flex items-center justify-center text-blue-300 shrink-0 mt-0.5 font-display font-bold text-xs">01</div>
+                            <div>
+                                <h4 class="font-display font-bold text-sm text-white">Supplier &amp; Sourcing Alignment</h4>
+                                <p class="text-xs text-silver-400 mt-0.5">Coordinating procurement requirements with vetted supply sources.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-royal-600/30 border border-royal-400/40 flex items-center justify-center text-blue-300 shrink-0 mt-0.5 font-display font-bold text-xs">02</div>
+                            <div>
+                                <h4 class="font-display font-bold text-sm text-white">Centralised Fourways Coordination</h4>
+                                <p class="text-xs text-silver-400 mt-0.5">Single-point dispatch, scheduling and freight movement oversight.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-8 h-8 rounded-lg bg-accent-orange/20 border border-accent-orange/40 flex items-center justify-center text-accent-orange shrink-0 mt-0.5 font-display font-bold text-xs">03</div>
+                            <div>
+                                <h4 class="font-display font-bold text-sm text-white">Direct Commercial Delivery</h4>
+                                <p class="text-xs text-silver-400 mt-0.5">Structured distribution to contractors, businesses and institutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Animated SVG Supply Chain Network Graphic -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="rounded-3xl bg-navy-900/80 backdrop-blur-xl border border-white/10 p-6 sm:p-10 shadow-2xl relative">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-mono uppercase tracking-widest text-silver-400">LIVE SUPPLY &amp; FREIGHT TOPOLOGY</span>
+                            <span class="inline-flex items-center gap-1.5 text-xs text-emerald-400 font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                Connected
+                            </span>
+                        </div>
+
+                        <svg viewBox="0 0 680 400" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#2563EB" stop-opacity="0.55"/>
+                                    <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+                                </radialGradient>
+                                <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#60A5FA"/>
+                                    <stop offset="50%" stop-color="#F97316"/>
+                                    <stop offset="100%" stop-color="#34D399"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Subtle Concentric Radar Rings -->
+                            <circle cx="340" cy="200" r="165" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="6 6"/>
+                            <circle cx="340" cy="200" r="115" stroke="rgba(59,130,246,0.16)" stroke-width="1"/>
+                            <circle cx="340" cy="200" r="95" fill="url(#hubGlow)"/>
+
+                            <!-- Connecting Supply Lines (Static Base) -->
+                            <path d="M120 95 C 210 95, 240 200, 340 200" stroke="rgba(148,163,184,0.25)" stroke-width="2"/>
+                            <path d="M120 305 C 210 305, 240 200, 340 200" stroke="rgba(148,163,184,0.25)" stroke-width="2"/>
+                            <path d="M340 200 C 440 200, 470 95, 560 95" stroke="rgba(148,163,184,0.25)" stroke-width="2"/>
+                            <path d="M340 200 C 440 200, 470 305, 560 305" stroke="rgba(148,163,184,0.25)" stroke-width="2"/>
+
+                            <!-- Animated Moving Freight Flow Dashes -->
+                            <path d="M120 95 C 210 95, 240 200, 340 200" stroke="url(#lineGrad1)" stroke-width="3" stroke-dasharray="10 14" class="animate-dash-flow"/>
+                            <path d="M120 305 C 210 305, 240 200, 340 200" stroke="url(#lineGrad1)" stroke-width="3" stroke-dasharray="10 14" class="animate-dash-flow"/>
+                            <path d="M340 200 C 440 200, 470 95, 560 95" stroke="url(#lineGrad1)" stroke-width="3" stroke-dasharray="10 14" class="animate-dash-flow"/>
+                            <path d="M340 200 C 440 200, 470 305, 560 305" stroke="url(#lineGrad1)" stroke-width="3" stroke-dasharray="10 14" class="animate-dash-flow"/>
+
+                            <!-- NODE 1: SUPPLIERS (Top Left) -->
+                            <g transform="translate(40, 55)">
+                                <rect width="150" height="78" rx="16" fill="#08142E" stroke="#3B82F6" stroke-width="1.5"/>
+                                <circle cx="26" cy="28" r="10" fill="#1D4ED8"/>
+                                <path d="M22 28H30M26 24V32" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+                                <text x="44" y="32" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">SUPPLIERS</text>
+                                <text x="16" y="56" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Goods &amp; Material Sources</text>
+                            </g>
+
+                            <!-- NODE 2: FREIGHT & TRANSIT (Bottom Left) -->
+                            <g transform="translate(40, 265)">
+                                <rect width="150" height="78" rx="16" fill="#08142E" stroke="#3B82F6" stroke-width="1.5"/>
+                                <circle cx="26" cy="28" r="10" fill="#1D4ED8"/>
+                                <path d="M21 28H31M28 25L31 28L28 31" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="44" y="32" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">TRANSPORT</text>
+                                <text x="16" y="56" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Commercial Freight Fleet</text>
+                            </g>
+
+                            <!-- CENTRAL HUB: T AND J GRANITE AND MARBLE -->
+                            <g transform="translate(245, 145)">
+                                <rect width="190" height="110" rx="22" fill="#0E2047" stroke="#F97316" stroke-width="2.5"/>
+                                <circle cx="95" cy="26" r="12" fill="#F97316"/>
+                                <path d="M90 26H100M95 21V31" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                <text x="95" y="56" text-anchor="middle" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">T AND J GRANITE</text>
+                                <text x="95" y="71" text-anchor="middle" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800">AND MARBLE</text>
+                                <text x="95" y="92" text-anchor="middle" fill="#FDBA74" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">FOURWAYS CENTRAL HUB</text>
+                            </g>
+
+                            <!-- NODE 3: DISTRIBUTION (Top Right) -->
+                            <g transform="translate(490, 55)">
+                                <rect width="150" height="78" rx="16" fill="#08142E" stroke="#34D399" stroke-width="1.5"/>
+                                <circle cx="26" cy="28" r="10" fill="#059669"/>
+                                <rect x="22" y="24" width="8" height="8" rx="1.5" stroke="white" stroke-width="1.6"/>
+                                <text x="44" y="32" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">DISTRIBUTION</text>
+                                <text x="16" y="56" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Scheduled Dispatch</text>
+                            </g>
+
+                            <!-- NODE 4: COMMERCIAL CLIENTS (Bottom Right) -->
+                            <g transform="translate(490, 265)">
+                                <rect width="150" height="78" rx="16" fill="#08142E" stroke="#34D399" stroke-width="1.5"/>
+                                <circle cx="26" cy="28" r="10" fill="#059669"/>
+                                <path d="M22 28L25 31L31 25" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="44" y="32" fill="white" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">CUSTOMERS</text>
+                                <text x="16" y="56" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Businesses &amp; Institutions</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. SOUTH AFRICAN CLIENT TESTIMONIALS (CLEARLY MARKED SAMPLE CARDS)    -->
+    <!-- ===================================================================== -->
+    <section id="testimonials" class="py-24 bg-silver-100/55 dark:bg-navy-900/50 backdrop-blur-sm border-y border-silver-200/80 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-14 reveal">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-700 dark:text-amber-300 text-xs font-bold uppercase tracking-wider">
+                    <span>Sample Testimonial Placeholders — Awaiting Verified Client Reviews</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 dark:text-white tracking-tight">
+                    CLIENT EXPERIENCE &amp; SERVICE STANDARDS
+                </h2>
+                <p class="text-sm sm:text-base text-navy-800/75 dark:text-silver-300">
+                    The examples below illustrate the standard of service feedback our logistics and supply hub is designed to deliver. Verified client reviews will be published here as engagements are completed.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Sample Card 1 -->
+                <div class="reveal rounded-3xl bg-white dark:bg-navy-950 border border-silver-200 dark:border-white/10 p-8 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-md bg-silver-100 dark:bg-navy-800 text-[10px] font-bold uppercase tracking-wider text-silver-500 dark:text-silver-300">
+                                Sample Placeholder
+                            </span>
+                            <div class="flex text-accent-orange text-sm">★★★★★</div>
+                        </div>
+                        <p class="text-sm text-navy-800/80 dark:text-silver-300 italic leading-relaxed mb-6">
+                            "Coordinating commercial deliveries across Gauteng requires clear communication and reliable scheduling. Having a responsive team based in Fourways makes dispatch planning straightforward."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-4 border-t border-silver-200 dark:border-white/10">
+                        <div class="w-10 h-10 rounded-full bg-royal-600/15 text-royal-600 dark:text-blue-400 font-display font-bold text-sm flex items-center justify-center">
+                            TM
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-navy-900 dark:text-white">Thabo Mokoena <span class="text-xs font-normal text-silver-500">(Sample)</span></p>
+                            <p class="text-xs text-silver-500 dark:text-silver-400">Operations Coordinator • Johannesburg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sample Card 2 -->
+                <div class="reveal rounded-3xl bg-white dark:bg-navy-950 border border-silver-200 dark:border-white/10 p-8 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-md bg-silver-100 dark:bg-navy-800 text-[10px] font-bold uppercase tracking-wider text-silver-500 dark:text-silver-300">
+                                Sample Placeholder
+                            </span>
+                            <div class="flex text-accent-orange text-sm">★★★★★</div>
+                        </div>
+                        <p class="text-sm text-navy-800/80 dark:text-silver-300 italic leading-relaxed mb-6">
+                            "Combining general supply sourcing with freight coordination saves our procurement desk valuable time when managing project material requirements."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-4 border-t border-silver-200 dark:border-white/10">
+                        <div class="w-10 h-10 rounded-full bg-royal-600/15 text-royal-600 dark:text-blue-400 font-display font-bold text-sm flex items-center justify-center">
+                            LM
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-navy-900 dark:text-white">Lerato Molefe <span class="text-xs font-normal text-silver-500">(Sample)</span></p>
+                            <p class="text-xs text-silver-500 dark:text-silver-400">Commercial Procurement • Gauteng</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sample Card 3 -->
+                <div class="reveal rounded-3xl bg-white dark:bg-navy-950 border border-silver-200 dark:border-white/10 p-8 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-2.5 py-1 rounded-md bg-silver-100 dark:bg-navy-800 text-[10px] font-bold uppercase tracking-wider text-silver-500 dark:text-silver-300">
+                                Sample Placeholder
+                            </span>
+                            <div class="flex text-accent-orange text-sm">★★★★★</div>
+                        </div>
+                        <p class="text-sm text-navy-800/80 dark:text-silver-300 italic leading-relaxed mb-6">
+                            "Professional quotation turnaround and practical distribution support are essential for keeping our business supply lines moving smoothly."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-4 border-t border-silver-200 dark:border-white/10">
+                        <div class="w-10 h-10 rounded-full bg-royal-600/15 text-royal-600 dark:text-blue-400 font-display font-bold text-sm flex items-center justify-center">
+                            PV
+                        </div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-navy-900 dark:text-white">Pieter van der Merwe <span class="text-xs font-normal text-silver-500">(Sample)</span></p>
+                            <p class="text-xs text-silver-500 dark:text-silver-400">Supply Chain Manager • Midrand</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. FREQUENTLY ASKED QUESTIONS (INTERACTIVE ACCORDION)                 -->
+    <!-- ===================================================================== -->
+    <section id="faqs" class="py-24 bg-white/60 dark:bg-navy-950/55 backdrop-blur-sm">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center space-y-4 mb-14 reveal">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider">
+                    <span>Corporate &amp; Service Information</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 dark:text-white tracking-tight">
+                    FREQUENTLY ASKED QUESTIONS
+                </h2>
+                <p class="text-base text-navy-800/75 dark:text-silver-300">
+                    Clear, straightforward answers regarding our services, operating base and quotation process.
+                </p>
+            </div>
+
+            <div class="space-y-4 reveal" id="faq-accordion">
+
+                <!-- FAQ 1 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>1. What services does T AND J GRANITE AND MARBLE provide?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            T AND J GRANITE AND MARBLE provides Freight Solutions, Logistics Management, General Supply, Distribution Services, Commercial Supply and Procurement Support tailored to business and organisational requirements.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>2. Where is the company based?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            The company operates from Fourways, Johannesburg, Gauteng, South Africa, and is registered under company registration number 2024/281577/07.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>3. Does the company provide freight solutions?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            Yes. We provide freight coordination and transportation solutions designed to support commercial and business cargo movement requirements.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>4. Can businesses request general supply services?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            Yes. Businesses, contractors and organisations can request general supply of goods, materials and business-related products according to their specific requirements.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>5. How can I request a logistics quotation?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            You can complete the Request a Quote form on this website with your service type, collection location, delivery destination and operational requirements to generate a structured quotation brief.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>6. Does the company work with businesses and organisations?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            Yes. Our services are structured for companies, contractors, institutions and commercial clients seeking reliable logistics, distribution and supply coordination.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>7. How can I contact the company?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            You can reach us directly via telephone or WhatsApp on <strong>079 029 8960</strong>, email us at <a href="mailto:info@tjlogisticsgroup.co.za" class="text-royal-600 dark:text-blue-400 font-semibold hover:underline">info@tjlogisticsgroup.co.za</a>, or submit an enquiry through the Request a Quote section on this website.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="faq-item rounded-2xl border border-silver-200 dark:border-white/10 bg-silver-100/50 dark:bg-navy-900/70 overflow-hidden">
+                    <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-navy-900 dark:text-white">
+                        <span>8. Can I request a customised supply solution?</span>
+                        <span class="faq-icon w-7 h-7 rounded-lg bg-royal-600/10 dark:bg-white/10 text-royal-600 dark:text-blue-400 flex items-center justify-center shrink-0 transition-transform duration-300 font-bold">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-inner px-6 pb-5 text-sm text-navy-800/80 dark:text-silver-300 leading-relaxed">
+                            Yes. Through our Commercial Supply and Procurement Support services, we assist in sourcing and coordinating products according to your specified business requirements.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 10 & 11. REQUEST A QUOTE & CORPORATE CONTACT SECTION                  -->
+    <!-- ===================================================================== -->
+    <section id="quote" class="py-24 bg-silver-100/60 dark:bg-navy-900/55 backdrop-blur-sm border-t border-silver-200/80 dark:border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+                <!-- Left: Premium Quotation Request Form -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="rounded-3xl bg-white dark:bg-navy-950 border border-silver-200 dark:border-white/10 p-8 sm:p-10 shadow-2xl">
+                        <div class="mb-8">
+                            <span class="inline-block px-3 py-1 rounded-full bg-royal-600/10 dark:bg-royal-500/20 text-royal-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider mb-3">
+                                Commercial Dispatch &amp; Supply Desk
+                            </span>
+                            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 dark:text-white">
+                                REQUEST A QUOTE
+                            </h2>
+                            <p class="text-sm text-navy-800/75 dark:text-silver-300 mt-1.5">
+                                Provide your logistics, freight or supply specifications below to submit a quotation request directly to our team.
+                            </p>
+                        </div>
+
+                        <form id="quote-form" action="https://formspree.io/f/meagyrgo" method="POST" novalidate class="space-y-5">
+                            <input type="hidden" name="_subject" value="New Quotation Request — T AND J GRANITE AND MARBLE">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Full Name *</label>
+                                    <input type="text" id="fullName" name="fullName" required placeholder="e.g. Sipho Ndlovu"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Company Name *</label>
+                                    <input type="text" id="companyName" name="companyName" required placeholder="e.g. Apex Commercial (Pty) Ltd"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="name@company.co.za"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="whatsapp" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">WhatsApp Number *</label>
+                                    <input type="tel" id="whatsapp" name="whatsapp" required placeholder="e.g. +27 79 029 8960"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="serviceRequired" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Service Required *</label>
+                                <select id="serviceRequired" name="serviceRequired" required
+                                        class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                    <option value="">Select a Service Division...</option>
+                                    <option value="Freight Solutions">01. Freight Solutions</option>
+                                    <option value="Logistics Management">02. Logistics Management</option>
+                                    <option value="General Supply">03. General Supply</option>
+                                    <option value="Distribution Services">04. Distribution Services</option>
+                                    <option value="Commercial Supply">05. Commercial Supply</option>
+                                    <option value="Procurement Support">06. Procurement Support</option>
+                                </select>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="collectionLocation" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Collection Location *</label>
+                                    <input type="text" id="collectionLocation" name="collectionLocation" required placeholder="e.g. Fourways, Johannesburg"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="deliveryDestination" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Delivery Destination *</label>
+                                    <input type="text" id="deliveryDestination" name="deliveryDestination" required placeholder="e.g. Pretoria / Gauteng"
+                                           class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="requirements" class="block text-xs font-bold uppercase tracking-wider text-navy-800 dark:text-silver-300 mb-2">Description of Requirements *</label>
+                                <textarea id="requirements" name="requirements" rows="4" required placeholder="Specify cargo details, approximate quantities, supply items, or preferred schedule..."
+                                          class="w-full px-4 py-3 rounded-xl bg-silver-100/70 dark:bg-navy-900 border border-silver-300 dark:border-white/15 text-sm text-navy-900 dark:text-white focus:outline-none focus:border-royal-600 transition-colors"></textarea>
+                            </div>
+
+                            <!-- Validation Alert Container -->
+                            <div id="form-feedback" class="hidden rounded-2xl p-4 text-sm"></div>
+
+                            <!-- Prominent Submit Button -->
+                            <button id="quote-submit-btn" type="submit" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-royal-600 via-royal-700 to-navy-900 hover:from-royal-500 hover:to-royal-700 text-white font-display font-bold text-sm uppercase tracking-wider shadow-xl shadow-royal-600/25 flex items-center justify-center gap-3 transition-all duration-300 transform hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed">
+                                <span id="quote-submit-text">SEND QUOTATION REQUEST</span>
+                                <svg class="w-5 h-5 text-accent-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </button>
+                        </form>
+
+                        <!-- Submission Confirmation & Summary Card -->
+                        <div id="quote-summary-panel" class="hidden mt-6 p-6 rounded-2xl bg-navy-950 text-white border border-emerald-500/40">
+                            <div class="flex items-start justify-between gap-4 mb-3">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-1">Request Submitted Successfully</span>
+                                    <h3 class="font-display font-bold text-lg">Quotation Request Sent</h3>
+                                </div>
+                                <button type="button" id="close-summary-btn" class="text-silver-400 hover:text-white text-xs uppercase font-bold">Close</button>
+                            </div>
+                            <p class="text-xs text-silver-300 leading-relaxed mb-4">
+                                Thank you. Your quotation request has been transmitted to <strong class="text-white">T AND J GRANITE AND MARBLE</strong>. You may also copy a record of your submission or follow up directly on WhatsApp (<strong class="text-white">079 029 8960</strong>).
+                            </p>
+                            <pre id="formatted-quote-text" class="p-4 rounded-xl bg-navy-900 border border-white/10 text-xs text-silver-200 whitespace-pre-wrap font-mono mb-4"></pre>
+                            <div class="flex flex-wrap gap-3">
+                                <button type="button" id="copy-quote-btn" class="px-4 py-2.5 rounded-xl bg-royal-600 hover:bg-royal-500 text-white font-display font-semibold text-xs uppercase tracking-wider transition-colors">
+                                    Copy Submission Record
+                                </button>
+                                <a href="https://wa.me/27790298960?text=Hello%20T%20AND%20J%20GRANITE%20AND%20MARBLE%2C%20I%20have%20just%20submitted%20a%20quotation%20request%20on%20your%20website." target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-[#25D366] hover:brightness-110 text-navy-950 font-display font-bold text-xs uppercase tracking-wider transition-all">
+                                    Follow Up on WhatsApp
+                                </a>
+                                <span id="copy-status" class="text-xs text-emerald-400 self-center hidden">Copied to clipboard!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Official Contact & Registry Credentials -->
+                <div id="contact" class="lg:col-span-5 reveal space-y-6">
+                    <div class="rounded-3xl bg-navy-950 text-white border border-white/10 p-8 sm:p-10 shadow-2xl space-y-6">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-silver-200 text-xs font-bold uppercase tracking-wider mb-3">
+                                Official Corporate Details
+                            </span>
+                            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                                CONTACT &amp; OPERATIONS
+                            </h2>
+                            <p class="text-sm text-silver-300 mt-1.5">
+                                Verified corporate registration and operating base details.
+                            </p>
+                        </div>
+
+                        <!-- Verified Entity Details -->
+                        <div class="p-5 rounded-2xl bg-navy-900/90 border border-white/10 space-y-3 text-xs">
+                            <div>
+                                <p class="text-silver-400 uppercase tracking-wider text-[10px]">Registered Company Name</p>
+                                <p class="font-display font-bold text-sm text-white mt-0.5">T AND J GRANITE AND MARBLE</p>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
+                                <div>
+                                    <p class="text-silver-400 uppercase tracking-wider text-[10px]">Registration Number</p>
+                                    <p class="font-mono font-semibold text-white mt-0.5">2024/281577/07</p>
+                                </div>
+                                <div>
+                                    <p class="text-silver-400 uppercase tracking-wider text-[10px]">Company Status</p>
+                                    <p class="font-semibold text-emerald-400 mt-0.5">In Business (Private)</p>
+                                </div>
+                            </div>
+                            <div class="pt-2 border-t border-white/10">
+                                <p class="text-silver-400 uppercase tracking-wider text-[10px]">Registration Date</p>
+                                <p class="font-semibold text-white mt-0.5">15 May 2024</p>
+                            </div>
+                        </div>
+
+                        <!-- Operating Location & Contact Channels -->
+                        <div class="space-y-4">
+                            <!-- Location -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-royal-600/20 border border-royal-500/30 flex items-center justify-center text-royal-400 shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-silver-400 font-semibold">Operating Location</p>
+                                    <p class="font-display font-bold text-sm text-white mt-0.5">Fourways, Johannesburg, Gauteng, South Africa</p>
+                                </div>
+                            </div>
+
+                            <!-- Telephone Line -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-royal-600/20 border border-royal-500/30 flex items-center justify-center text-royal-400 shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-silver-400 font-semibold">Telephone Line</p>
+                                    <a href="tel:+27790298960" class="inline-block font-display font-bold text-base text-white hover:text-accent-orange transition-colors mt-0.5">079 029 8960</a>
+                                    <p class="text-xs text-silver-400 mt-0.5">+27 79 029 8960</p>
+                                </div>
+                            </div>
+
+                            <!-- Corporate Email -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-royal-600/20 border border-royal-500/30 flex items-center justify-center text-royal-400 shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-silver-400 font-semibold">Corporate Email</p>
+                                    <a href="mailto:info@tjlogisticsgroup.co.za" class="inline-block font-display font-bold text-sm sm:text-base text-white hover:text-accent-orange transition-colors mt-0.5 break-all">info@tjlogisticsgroup.co.za</a>
+                                </div>
+                            </div>
+
+                            <!-- WhatsApp Direct Desk -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-[#25D366]/20 border border-[#25D366]/40 flex items-center justify-center text-[#25D366] shrink-0">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-silver-400 font-semibold">WhatsApp Direct Desk</p>
+                                    <a href="https://wa.me/27790298960?text=Hello%20T%20AND%20J%20GRANITE%20AND%20MARBLE%2C%20I%20would%20like%20to%20enquire%20about%20your%20logistics%2C%20freight%20and%20supply%20services." target="_blank" rel="noopener noreferrer" class="inline-block font-display font-bold text-base text-[#25D366] hover:underline mt-0.5">079 029 8960</a>
+                                    <p class="text-xs text-silver-400 mt-0.5">Click to chat on WhatsApp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 16. MULTI-COLUMN CORPORATE FOOTER                                     -->
+    <!-- ===================================================================== -->
+    <footer class="bg-navy-950/80 backdrop-blur-md text-silver-300 border-t border-white/10 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+
+                <!-- Column 1: Brand & Tagline -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-royal-600 flex items-center justify-center text-white font-display font-extrabold text-sm">
+                            T&amp;J
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-sm text-white leading-tight">T AND J GRANITE AND MARBLE</h3>
+                            <p class="text-[10px] text-silver-400 uppercase tracking-wider">Reg: 2024/281577/07</p>
+                        </div>
+                    </div>
+                    <p class="font-display font-bold text-xs tracking-wider text-accent-orange uppercase">
+                        CONNECTING BUSINESSES. MOVING THE FUTURE.
+                    </p>
+                    <p class="text-xs text-silver-400 leading-relaxed">
+                        Private Company • Registered 15 May 2024 • Operating from Fourways, Johannesburg, Gauteng, South Africa.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Navigation -->
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-xs text-silver-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#hub" class="hover:text-white transition-colors">Freight and Supply Hub</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contacts</a></li>
+                        <li><a href="#quote" class="hover:text-accent-orange text-silver-200 font-semibold transition-colors">Request a Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Services -->
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Our Services</h4>
+                    <ul class="space-y-2.5 text-xs text-silver-400">
+                        <li><a href="#services" class="hover:text-white transition-colors">Freight Solutions</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Logistics Management</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">General Supply</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Distribution Services</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Commercial Supply</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Procurement Support</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact & WhatsApp -->
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Corporate Contact</h4>
+                    <ul class="space-y-3 text-xs text-silver-400">
+                        <li>
+                            <span class="block text-silver-200 font-semibold">Operating Location:</span>
+                            Fourways, Johannesburg, Gauteng, South Africa
+                        </li>
+                        <li>
+                            <span class="block text-silver-200 font-semibold">Telephone:</span>
+                            <a href="tel:+27790298960" class="text-silver-200 hover:text-white transition-colors">079 029 8960</a>
+                        </li>
+                        <li>
+                            <span class="block text-silver-200 font-semibold">Email:</span>
+                            <a href="mailto:info@tjlogisticsgroup.co.za" class="text-silver-200 hover:text-white transition-colors break-all">info@tjlogisticsgroup.co.za</a>
+                        </li>
+                        <li>
+                            <span class="block text-silver-200 font-semibold">WhatsApp Contact:</span>
+                            <a href="https://wa.me/27790298960?text=Hello%20T%20AND%20J%20GRANITE%20AND%20MARBLE%2C%20I%20would%20like%20to%20enquire%20about%20your%20logistics%2C%20freight%20and%20supply%20services." target="_blank" rel="noopener noreferrer" class="text-[#25D366] hover:underline font-medium">
+                                079 029 8960 (Chat on WhatsApp)
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silver-500">
+                <p>&copy; <span id="current-year">2025</span> T AND J GRANITE AND MARBLE (Reg: 2024/281577/07). All Rights Reserved.</p>
+                <p>Logistics • Freight • Distribution • General Supply Hub</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- ORIGINAL OFFICIAL WHATSAPP FLOATING ICON (FIXED BOTTOM-RIGHT)         -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+        <!-- Official WhatsApp Circular Floating Button -->
+        <a id="whatsapp-float-btn"
+           href="https://wa.me/27790298960?text=Hello%20T%20AND%20J%20GRANITE%20AND%20MARBLE%2C%20I%20would%20like%20to%20enquire%20about%20your%20logistics%2C%20freight%20and%20supply%20services."
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Contact T AND J GRANITE AND MARBLE on WhatsApp (079 029 8960)"
+           title="Chat with us on WhatsApp: 079 029 8960"
+           class="group relative w-16 h-16 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl shadow-[#25D366]/40 hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-none">
+            <!-- Subtle Pulse Ring -->
+            <span class="absolute inset-0 rounded-full bg-[#25D366] animate-whatsapp-ring pointer-events-none"></span>
+            <!-- Authentic Original WhatsApp Vector Emblem -->
+            <svg class="relative z-10 w-9 h-9 fill-current" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE CORPORATE JAVASCRIPT                                      -->
+    <!-- ===================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Page Loader Fade-out
+            const loader = document.getElementById('page-loader');
+            setTimeout(() => {
+                loader.style.opacity = '0';
+                loader.style.visibility = 'hidden';
+            }, 550);
+
+            // 2. Dynamic Copyright Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 3. Day / Night Mode Toggle with LocalStorage Persistence
+            const htmlEl = document.documentElement;
+            const themeToggle = document.getElementById('theme-toggle');
+            const sunIcon = document.getElementById('sun-icon');
+            const moonIcon = document.getElementById('moon-icon');
+
+            function applyTheme(isDark) {
+                if (isDark) {
+                    htmlEl.classList.add('dark');
+                    if (sunIcon) sunIcon.classList.remove('hidden');
+                    if (moonIcon) moonIcon.classList.add('hidden');
+                } else {
+                    htmlEl.classList.remove('dark');
+                    if (sunIcon) sunIcon.classList.add('hidden');
+                    if (moonIcon) moonIcon.classList.remove('hidden');
+                }
+            }
+
+            const savedTheme = localStorage.getItem('tj_theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+            if (themeToggle) {
+                themeToggle.addEventListener('click', () => {
+                    const isDark = !htmlEl.classList.contains('dark');
+                    applyTheme(isDark);
+                    localStorage.setItem('tj_theme', isDark ? 'dark' : 'light');
+                });
+            }
+
+            // 4. Mobile Hamburger Drawer Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const ham1 = document.getElementById('ham-1');
+            const ham2 = document.getElementById('ham-2');
+            const ham3 = document.getElementById('ham-3');
+            let menuOpen = false;
+
+            function toggleMobileMenu(forceState) {
+                if (!mobileMenu) return;
+                menuOpen = typeof forceState === 'boolean' ? forceState : !menuOpen;
+                mobileMenu.classList.toggle('hidden', !menuOpen);
+                if (ham1 && ham2 && ham3) {
+                    if (menuOpen) {
+                        ham1.style.transform = 'translateY(7px) rotate(45deg)';
+                        ham2.style.opacity = '0';
+                        ham3.style.transform = 'translateY(-7px) rotate(-45deg)';
+                    } else {
+                        ham1.style.transform = '';
+                        ham2.style.opacity = '1';
+                        ham3.style.transform = '';
+                    }
+                }
+            }
+
+            if (mobileBtn) {
+                mobileBtn.addEventListener('click', () => toggleMobileMenu());
+            }
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => toggleMobileMenu(false));
+            });
+            // 5. Full-Website Video-Like Cinematic Slideshow (6 Uploaded Pexels Photos)
+            const slides = document.querySelectorAll('.global-bg-slide');
+            const dots = document.querySelectorAll('.hero-dot');
+            const captionEl = document.getElementById('hero-slide-caption');
+            const slideCaptions = [
+                '01 / 06 — Highway Freight Transit',
+                '02 / 06 — Container & Port Logistics',
+                '03 / 06 — Commercial Road Haulage',
+                '04 / 06 — Organized Supply & Equipment Storage',
+                '05 / 06 — Logistics Distribution Warehouse',
+                '06 / 06 — Gauteng Commercial Hub'
+            ];
+            let currentSlide = 0;
+            let slideInterval;
+
+            function showSlide(index) {
+                slides.forEach((s, i) => {
+                    s.classList.toggle('active', i === index);
+                });
+                dots.forEach((d, i) => {
+                    if (i === index) {
+                        d.classList.remove('w-3', 'bg-white/35');
+                        d.classList.add('w-8', 'bg-accent-orange');
+                    } else {
+                        d.classList.remove('w-8', 'bg-accent-orange');
+                        d.classList.add('w-3', 'bg-white/35');
+                    }
+                });
+                captionEl.textContent = slideCaptions[index];
+                currentSlide = index;
+            }
+
+            function startSlideshow() {
+                slideInterval = setInterval(() => {
+                    showSlide((currentSlide + 1) % slides.length);
+                }, 6500);
+            }
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    clearInterval(slideInterval);
+                    showSlide(parseInt(dot.dataset.slide, 10));
+                    startSlideshow();
+                });
+            });
+            startSlideshow();
+
+            // 6. Scroll Reveal Observer
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+            // 7. Service Card "Request Service" Pre-selection
+            const serviceSelect = document.getElementById('serviceRequired');
+            document.querySelectorAll('.request-service-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const selectedService = btn.dataset.service;
+                    serviceSelect.value = selectedService;
+                    document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+                    setTimeout(() => serviceSelect.focus(), 650);
+                });
+            });
+
+            // 8. Interactive FAQ Accordion
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const toggle = item.querySelector('.faq-toggle');
+                toggle.addEventListener('click', () => {
+                    const isOpen = item.classList.contains('open');
+                    faqItems.forEach(i => i.classList.remove('open'));
+                    if (!isOpen) item.classList.add('open');
+                });
+            });
+
+            // 9. Quotation Request Form Validation & Live Formspree Submission
+            const quoteForm = document.getElementById('quote-form');
+            const formFeedback = document.getElementById('form-feedback');
+            const summaryPanel = document.getElementById('quote-summary-panel');
+            const closeSummaryBtn = document.getElementById('close-summary-btn');
+            const submitBtn = document.getElementById('quote-submit-btn');
+            const submitBtnText = document.getElementById('quote-submit-text');
+
+            quoteForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                formFeedback.classList.add('hidden');
+                summaryPanel.classList.add('hidden');
+
+                const fullName = document.getElementById('fullName').value.trim();
+                const companyName = document.getElementById('companyName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const whatsapp = document.getElementById('whatsapp').value.trim();
+                const service = document.getElementById('serviceRequired').value.trim();
+                const collection = document.getElementById('collectionLocation').value.trim();
+                const destination = document.getElementById('deliveryDestination').value.trim();
+                const requirements = document.getElementById('requirements').value.trim();
+
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (!fullName || !companyName || !email || !whatsapp || !service || !collection || !destination || !requirements) {
+                    formFeedback.textContent = 'Please complete all required fields before sending your quotation request.';
+                    formFeedback.className = 'rounded-2xl p-4 text-sm bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 font-medium';
+                    formFeedback.classList.remove('hidden');
+                    return;
+                }
+
+                if (!emailRegex.test(email)) {
+                    formFeedback.textContent = 'Please enter a valid corporate or business email address.';
+                    formFeedback.className = 'rounded-2xl p-4 text-sm bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 font-medium';
+                    formFeedback.classList.remove('hidden');
+                    return;
+                }
+
+                // Submit to Formspree endpoint
+                submitBtn.disabled = true;
+                submitBtnText.textContent = 'SENDING REQUEST...';
+
+                try {
+                    const formData = new FormData(quoteForm);
+                    const response = await fetch('https://formspree.io/f/meagyrgo', {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (response.ok) {
+                        summaryPanel.classList.remove('hidden');
+                        summaryPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                        quoteForm.reset();
+                    } else {
+                        const data = await response.json().catch(() => ({}));
+                        const errorMsg = (data.errors && data.errors.length)
+                            ? data.errors.map(err => err.message).join(', ')
+                            : 'There was an issue submitting your quotation request. Please try again or contact us directly on WhatsApp (079 029 8960).';
+                        formFeedback.textContent = errorMsg;
+                        formFeedback.className = 'rounded-2xl p-4 text-sm bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 font-medium';
+                        formFeedback.classList.remove('hidden');
+                    }
+                } catch (error) {
+                    formFeedback.textContent = 'Network error while sending your quotation request. Please check your connection or message us directly on WhatsApp (079 029 8960).';
+                    formFeedback.className = 'rounded-2xl p-4 text-sm bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 font-medium';
+                    formFeedback.classList.remove('hidden');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtnText.textContent = 'SEND QUOTATION REQUEST';
+                }
+            });
+
+            closeSummaryBtn.addEventListener('click', () => {
+                summaryPanel.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
